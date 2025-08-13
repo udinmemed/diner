@@ -1,0 +1,91 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ajakan Dinner Romantis</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at center, #ffe6e6, #ffb3b3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      position: relative;
+      overflow: hidden;
+    }
+    h1 {
+      color: #b30000;
+    }
+    p {
+      font-size: 18px;
+      color: #333;
+    }
+    button {
+      background-color: #b30000;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    button:hover {
+      background-color: #800000;
+    }
+    .flower {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      background: radial-gradient(circle, #ff0000 60%, #b30000 100%);
+      border-radius: 50%;
+      animation: float 6s infinite ease-in-out;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-200px); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_63f0d7f04b.mp3?filename=romantic-11272.mp3" type="audio/mpeg">
+  </audio>
+  <div class="container">
+    <h1>Selamat Ulang Tahun Sayang ❤️</h1>
+    <p>Semoga kamu selalu hebat, kaya raya, tetap cinta dan sayang aku selamanya.<br>
+    Aku ingin mengajak kamu dinner romantis ✨<br>
+    Tempat: Emilia Cucina<br>
+    Waktu: 14 Agustus Jam 5 Sore</p>
+    <button onclick="reply('A')">A. Mau</button>
+    <button onclick="reply('B')">B. Mau Bangetss 💥</button>
+    <p id="result"></p>
+  </div>
+
+  <script>
+    function reply(choice) {
+      document.getElementById("result").innerHTML = "Yeyyy kita akan dinner malam ini sayang ❤️ dan nantikan kejutannya 🎁";
+    }
+    // Bunga animasi
+    for(let i=0; i<15; i++) {
+      let flower = document.createElement('div');
+      flower.className = 'flower';
+      flower.style.left = Math.random() * 100 + 'vw';
+      flower.style.top = (Math.random() * 100) + 'vh';
+      flower.style.animationDuration = (Math.random() * 3 + 3) + 's';
+      document.body.appendChild(flower);
+    }
+  </script>
+</body>
+</html>
